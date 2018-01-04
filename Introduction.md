@@ -9,7 +9,8 @@ public void testMyClassTest01() {
  List<AssertObject<?>> assertObjects = assertObjectCreator.getAssertObjects(packagesToScan);
  assertFalse(assertObjects.isEmpty());
   for(AssertObject<?> assertObject : assertObjects) {
-	assertEquals(assertObject.getClassFieldName(),assertObject.getExpectedValue(), assertObject.getReturnedValue());
+	assertEquals(assertObject.getClassFieldName(),
+          assertObject.getExpectedValue(), assertObject.getReturnedValue());
   }
 }
 
